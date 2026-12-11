@@ -4,7 +4,7 @@ public class Concurrente {
 
 	public static void main(String[] args) throws InterruptedException {
 		
-		Runnable tareaA = new TareaA();
+		Runnable tareaA = new TareaA();    
 		Runnable tareaB = new TareaB();
 		
 		Thread a = new Thread(tareaA);
