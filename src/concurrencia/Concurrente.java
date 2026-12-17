@@ -20,7 +20,7 @@ public class Concurrente {
 		
 		a.join();
 		b.join();
-		
+		  
 		System.out.println("Trabajo terminado.");
 	}
 	
